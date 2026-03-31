@@ -28,7 +28,8 @@ app.use('/api/v1/roles', require('./routes/roles'));
 app.use('/api/v1/auth', require('./routes/auth'));
 app.use('/api/v1/carts', require('./routes/carts'));
 app.use('/api/v1/upload', require('./routes/upload'));
-mongoose.connect('mongodb://localhost:27017/NNPTUD-C3');
+app.use('/api/v1/messages', require('./routes/messages'));
+mongoose.connect('mongodb+srv://anhkhoanguyenhoang14042004_db_user:brOkxMOKBRcQEQK0@cluster0.hm8luix.mongodb.net/NNPTUD-C3?retryWrites=true&w=majority&appName=Cluster0');
 mongoose.connection.on('connected',()=>{
   console.log("connected");
 })

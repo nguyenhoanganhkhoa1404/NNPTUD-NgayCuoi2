@@ -174,18 +174,35 @@ router.post('/users-excel', uploadExcel.single('file'), async function (req, res
             return res.status(500).send({ message: "Role 'user' not found in database." });
         }
 
+        // Tự động xóa các user có tên bắt đầu bằng "user" để tránh lỗi trùng lặp bọc Object lần trước
+        await User.deleteMany({ username: { $regex: /^user/i } });
+        
         let createdUsers = [];
         let errors = [];
 
         for (let index = 2; index <= worksheet.rowCount; index++) {
             const element = worksheet.getRow(index);
-            let username = element.getCell(1).value;
-            let email = element.getCell(2).value;
+            let unameVal = element.getCell(1).value;
+            let emailVal = element.getCell(2).value;
+
+            function extractText(val) {
+                if (!val) return "";
+                if (typeof val !== 'object') return val.toString().trim();
+                if (val.richText) return val.richText.map(r => r.text).join('').trim();
+                if (val.text) return val.text.toString().trim();
+                if (val.hyperlink) return val.hyperlink.toString().trim();
+                if (val.result) return val.result.toString().trim();
+                return val.toString().trim();
+            }
+
+            let username = extractText(unameVal);
+            let email = extractText(emailVal);
+
+            if (email.startsWith('mailto:')) {
+                email = email.replace('mailto:', '');
+            }
 
             if (!username || !email) continue;
-
-            username = username.text ? username.text : username.toString();
-            email = email.text ? email.text : email.toString();
 
             try {
                 let generatedPassword = crypto.randomBytes(8).toString('hex');

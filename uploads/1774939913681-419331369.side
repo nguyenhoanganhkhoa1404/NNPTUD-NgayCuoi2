@@ -1,0 +1,868 @@
+{
+  "id": "35c4ff1d-3f30-45b8-9751-31fc4ac924df",
+  "version": "2.0",
+  "name": "Group 5",
+  "url": "https://demo.nopcommerce.com",
+  "tests": [{
+    "id": "9c5f8561-181f-4959-994f-21f61e51eb80",
+    "name": "Test case 02 - Login",
+    "commands": [{
+      "id": "4a9b905c-d299-4e43-a49d-1f0357feeb71",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b7926034-5c7d-4671-8c7a-aef2125de29c",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1280x672",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fefc4206-b1a7-42dd-aace-60e2ef8bbe4a",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Log in",
+      "targets": [
+        ["linkText=Log in", "linkText"],
+        ["css=.ico-login", "css:finder"],
+        ["xpath=//a[contains(text(),'Log in')]", "xpath:link"],
+        ["xpath=//a[contains(@href, '/login?returnUrl=%2F')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Log in')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "c5611227-7102-44ac-9a40-8079638eb9d7",
+      "comment": "",
+      "command": "type",
+      "target": "id=Email",
+      "targets": [
+        ["id=Email", "id"],
+        ["name=Email", "name"],
+        ["css=#Email", "css:finder"],
+        ["xpath=//input[@id='Email']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/div/div[2]/form/div/div/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": "testcase1234567@gmail.com"
+    }, {
+      "id": "3414b6c9-d8ae-46d8-828c-14b4385cf688",
+      "comment": "",
+      "command": "type",
+      "target": "id=Password",
+      "targets": [
+        ["id=Password", "id"],
+        ["name=Password", "name"],
+        ["css=#Password", "css:finder"],
+        ["xpath=//input[@id='Password']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/div/div[2]/form/div/div[2]/div/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/input", "xpath:position"]
+      ],
+      "value": "123456"
+    }, {
+      "id": "fdab28c3-9b27-4152-b7fb-2fbdaee952d7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.inputs:nth-child(1)",
+      "targets": [
+        ["css=.inputs:nth-child(1)", "css:finder"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/div/div[2]/form/div/div", "xpath:idRelative"],
+        ["xpath=//form/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "32037959-5e87-4567-b760-101981df8cdf",
+      "comment": "",
+      "command": "type",
+      "target": "id=Email",
+      "targets": [
+        ["id=Email", "id"],
+        ["name=Email", "name"],
+        ["css=#Email", "css:finder"],
+        ["xpath=//input[@id='Email']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/div/div[2]/form/div/div/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": "testc"
+    }, {
+      "id": "fe829980-7daa-442b-890a-8681be827d8a",
+      "comment": "",
+      "command": "type",
+      "target": "id=Email",
+      "targets": [
+        ["id=Email", "id"],
+        ["name=Email", "name"],
+        ["css=#Email", "css:finder"],
+        ["xpath=//input[@id='Email']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/div/div[2]/form/div/div/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": "testcase1234567@gmail.com"
+    }, {
+      "id": "8d8161c4-0e69-4ba5-9c20-430a82fb0d5a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.login-button",
+      "targets": [
+        ["css=.login-button", "css:finder"],
+        ["xpath=(//button[@type='submit'])[2]", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/div/div[2]/form/div[2]/button", "xpath:idRelative"],
+        ["xpath=//form/div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "8f7fa69d-a081-4827-a0be-47fe6bdd1bb7",
+    "name": "Test case 03 - Log out",
+    "commands": [{
+      "id": "af0ed296-922e-4b2d-9b05-089d8debc252",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0d0a3d29-ef21-45b5-a9a8-e320d46168e2",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1280x672",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "688ed0d9-73a9-48bc-9bb4-80fb1022d90b",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Log out",
+      "targets": [
+        ["linkText=Log out", "linkText"],
+        ["css=.ico-logout", "css:finder"],
+        ["xpath=//a[contains(text(),'Log out')]", "xpath:link"],
+        ["xpath=//a[contains(@href, '/logout')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Log out')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "8dfcad0e-e68c-4a24-ab96-ded67077a7c1",
+    "name": "Test case 01 - Register",
+    "commands": [{
+      "id": "9cb074d2-53a2-490a-ad73-91f747f8b579",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b6320bed-fe36-482c-9af7-629e851a7c2e",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1280x672",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "496e70f6-cb8e-42cd-92b9-8445d4835393",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Register",
+      "targets": [
+        ["linkText=Register", "linkText"],
+        ["css=.ico-register", "css:finder"],
+        ["xpath=//a[contains(text(),'Register')]", "xpath:link"],
+        ["xpath=//a[contains(@href, '/register?returnUrl=%2F')]", "xpath:href"],
+        ["xpath=//li/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Register')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "0a01713c-f4e2-4a6a-a0e7-09cd46143d00",
+      "comment": "",
+      "command": "click",
+      "target": "id=gender-male",
+      "targets": [
+        ["id=gender-male", "id"],
+        ["name=Gender", "name"],
+        ["css=#gender-male", "css:finder"],
+        ["xpath=//input[@id='gender-male']", "xpath:attributes"],
+        ["xpath=//div[@id='gender']/span/input", "xpath:idRelative"],
+        ["xpath=//span/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2d567dd8-19a2-4cf9-bf29-a422b896dfee",
+      "comment": "",
+      "command": "click",
+      "target": "id=FirstName",
+      "targets": [
+        ["id=FirstName", "id"],
+        ["name=FirstName", "name"],
+        ["css=#FirstName", "css:finder"],
+        ["xpath=//input[@id='FirstName']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/form/section/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "870337cb-04a7-496a-bdbe-ca0d68ab9e43",
+      "comment": "",
+      "command": "type",
+      "target": "id=FirstName",
+      "targets": [
+        ["id=FirstName", "id"],
+        ["name=FirstName", "name"],
+        ["css=#FirstName", "css:finder"],
+        ["xpath=//input[@id='FirstName']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/form/section/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "test"
+    }, {
+      "id": "784ec22a-96b0-409d-af7d-8e3eb278b1a6",
+      "comment": "",
+      "command": "type",
+      "target": "id=LastName",
+      "targets": [
+        ["id=LastName", "id"],
+        ["name=LastName", "name"],
+        ["css=#LastName", "css:finder"],
+        ["xpath=//input[@id='LastName']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/form/section/div/div[3]/input", "xpath:idRelative"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": "user"
+    }, {
+      "id": "78cae3b4-ecde-4cc0-96fe-25a517dee68f",
+      "comment": "",
+      "command": "type",
+      "target": "id=Email",
+      "targets": [
+        ["id=Email", "id"],
+        ["name=Email", "name"],
+        ["css=#Email", "css:finder"],
+        ["xpath=//input[@id='Email']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/form/section/div/div[4]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": "testcase123456@gmail.com"
+    }, {
+      "id": "104ccc71-6b5b-43f0-b9a1-a55d18fa5fd0",
+      "comment": "",
+      "command": "click",
+      "target": "id=Email",
+      "targets": [
+        ["id=Email", "id"],
+        ["name=Email", "name"],
+        ["css=#Email", "css:finder"],
+        ["xpath=//input[@id='Email']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/form/section/div/div[4]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "80e44fd0-94c4-4cf4-aa1c-1f3732acac82",
+      "comment": "",
+      "command": "type",
+      "target": "id=Email",
+      "targets": [
+        ["id=Email", "id"],
+        ["name=Email", "name"],
+        ["css=#Email", "css:finder"],
+        ["xpath=//input[@id='Email']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/form/section/div/div[4]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": "testcase1234567@gmail.com"
+    }, {
+      "id": "63c452ae-6069-4303-bbf8-d42c2db9f292",
+      "comment": "",
+      "command": "click",
+      "target": "id=Company",
+      "targets": [
+        ["id=Company", "id"],
+        ["name=Company", "name"],
+        ["css=#Company", "css:finder"],
+        ["xpath=//input[@id='Company']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/form/section[2]/div/div/input", "xpath:idRelative"],
+        ["xpath=//section[2]/div/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "675315b9-b2c0-49ef-a736-2e0cf619cf24",
+      "comment": "",
+      "command": "type",
+      "target": "id=Company",
+      "targets": [
+        ["id=Company", "id"],
+        ["name=Company", "name"],
+        ["css=#Company", "css:finder"],
+        ["xpath=//input[@id='Company']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/form/section[2]/div/div/input", "xpath:idRelative"],
+        ["xpath=//section[2]/div/div/input", "xpath:position"]
+      ],
+      "value": "company"
+    }, {
+      "id": "5e21ed57-fd7d-4eff-b380-2f6375ef9222",
+      "comment": "",
+      "command": "click",
+      "target": "id=Password",
+      "targets": [
+        ["id=Password", "id"],
+        ["name=Password", "name"],
+        ["css=#Password", "css:finder"],
+        ["xpath=//input[@id='Password']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/form/section[4]/div/div/input", "xpath:idRelative"],
+        ["xpath=//section[4]/div/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c213cb2c-09fb-4162-9c24-b54374217010",
+      "comment": "",
+      "command": "type",
+      "target": "id=Password",
+      "targets": [
+        ["id=Password", "id"],
+        ["name=Password", "name"],
+        ["css=#Password", "css:finder"],
+        ["xpath=//input[@id='Password']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/form/section[4]/div/div/input", "xpath:idRelative"],
+        ["xpath=//section[4]/div/div/input", "xpath:position"]
+      ],
+      "value": "123456"
+    }, {
+      "id": "29e79547-72d5-4438-b821-d4ca1b1387ce",
+      "comment": "",
+      "command": "click",
+      "target": "id=ConfirmPassword",
+      "targets": [
+        ["id=ConfirmPassword", "id"],
+        ["name=ConfirmPassword", "name"],
+        ["css=#ConfirmPassword", "css:finder"],
+        ["xpath=//input[@id='ConfirmPassword']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/form/section[4]/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//section[4]/div/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5760cd55-5828-411c-b19c-f3a5523d4d2a",
+      "comment": "",
+      "command": "type",
+      "target": "id=ConfirmPassword",
+      "targets": [
+        ["id=ConfirmPassword", "id"],
+        ["name=ConfirmPassword", "name"],
+        ["css=#ConfirmPassword", "css:finder"],
+        ["xpath=//input[@id='ConfirmPassword']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/form/section[4]/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//section[4]/div/div[2]/input", "xpath:position"]
+      ],
+      "value": "123456"
+    }, {
+      "id": "51cce784-8af7-48bc-b6d6-97c0ad75f0c0",
+      "comment": "",
+      "command": "click",
+      "target": "id=register-button",
+      "targets": [
+        ["id=register-button", "id"],
+        ["name=register-button", "name"],
+        ["css=#register-button", "css:finder"],
+        ["xpath=//button[@id='register-button']", "xpath:attributes"],
+        ["xpath=//main[@id='main']/div/section/div/div[2]/form/section[5]/button", "xpath:idRelative"],
+        ["xpath=//section[5]/button", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "fef06ae2-b181-4e79-84e5-8e7583a7afc8",
+    "name": "Test case 05 - Cart Count",
+    "commands": [{
+      "id": "f324e5d1-306d-41a8-97ca-644cee2e5826",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "39089a3b-daa9-4b46-91c1-25a1fb79b5e5",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1280x672",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d4eae5c2-9dd8-4ddc-a6f1-5a9b54a0ad07",
+      "comment": "",
+      "command": "open",
+      "target": "/cell-phones",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e1c4c6ae-9468-4e49-b72d-6a8c6d1f5c11",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=.product-box-add-to-cart-button",
+      "targets": [
+        ["css=.product-box-add-to-cart-button", "css:finder"]
+      ],
+      "value": "30000"
+    }, {
+      "id": "c1d2e3f4-a5b6-4c7d-8e9f-0a1b2c3d4e5f",
+      "comment": "",
+      "command": "storeXpathCount",
+      "target": "xpath=//button[contains(@class,'product-box-add-to-cart-button')]",
+      "targets": [],
+      "value": "count"
+    }, {
+      "id": "d2e3f4a5-b6c7-4d8e-9f0a-1b2c3d4e5f6a",
+      "comment": "",
+      "command": "echo",
+      "target": "${count}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e3f4a5b6-c7d8-4e9f-0a1b-2c3d4e5f6a7b",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return 1",
+      "targets": [],
+      "value": "d"
+    }, {
+      "id": "f4a5b6c7-d8e9-4f0a-1b2c-3d4e5f6a7b8c",
+      "comment": "",
+      "command": "while",
+      "target": "${d} <= ${count}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a5b6c7d8-e9f0-4a1b-2c3d-4e5f6a7b8c9d",
+      "comment": "",
+      "command": "click",
+      "target": "xpath=(//button[contains(@class,'product-box-add-to-cart-button')])[${d}]",
+      "targets": [
+        ["xpath=(//button[contains(@class,'product-box-add-to-cart-button')])[${d}]", "xpath:attributes"]
+      ],
+      "value": ""
+    }, {
+      "id": "b6c7d8e9-f0a1-4b2c-3d4e-5f6a7b8c9d0e",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return ${d} + 1",
+      "targets": [],
+      "value": "d"
+    }, {
+      "id": "c7d8e9f0-a1b2-4c3d-4e5f-6a7b8c9d0e1f",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d8e9f0a1-b2c3-4d4e-5f6a-7b8c9d0e1f2a",
+      "comment": "",
+      "command": "storeText",
+      "target": "css=.cart-qty",
+      "targets": [
+        ["css=.cart-qty", "css:finder"]
+      ],
+      "value": "total"
+    }, {
+      "id": "e9f0a1b2-c3d4-4e5f-6a7b-8c9d0e1f2a3b",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return parseFloat(${total}.substring(1, ${total}.length-1))",
+      "targets": [],
+      "value": "total"
+    }, {
+      "id": "f0a1b2c3-d4e5-4f6a-7b8c-9d0e1f2a3b4c",
+      "comment": "",
+      "command": "echo",
+      "target": "${total}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+      "comment": "",
+      "command": "verify",
+      "target": "count",
+      "targets": [],
+      "value": "${total}"
+    }]
+  }, {
+    "id": "8c04ca95-d8c9-4490-8ba2-c19bde5eaec6",
+    "name": "Test case 04 - Apple",
+    "commands": [{
+      "id": "a483c626-595d-4532-bb22-fc2e5090347f",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f4ce08bc-0197-428d-8439-7b4354c00478",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1280x672",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2151375f-4bf8-43bd-bf81-3662c2342844",
+      "comment": "",
+      "command": "click",
+      "target": "id=small-searchterms",
+      "targets": [
+        ["id=small-searchterms", "id"],
+        ["name=q", "name"],
+        ["css=#small-searchterms", "css:finder"],
+        ["xpath=//input[@id='small-searchterms']", "xpath:attributes"],
+        ["xpath=//form[@id='small-search-box-form']/input", "xpath:idRelative"],
+        ["xpath=//form/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f8f2996b-387b-435e-8497-0d55393af3eb",
+      "comment": "",
+      "command": "type",
+      "target": "id=small-searchterms",
+      "targets": [
+        ["id=small-searchterms", "id"],
+        ["name=q", "name"],
+        ["css=#small-searchterms", "css:finder"],
+        ["xpath=//input[@id='small-searchterms']", "xpath:attributes"],
+        ["xpath=//form[@id='small-search-box-form']/input", "xpath:idRelative"],
+        ["xpath=//form/input", "xpath:position"]
+      ],
+      "value": "Apple"
+    }, {
+      "id": "bb9b76ac-b680-4e14-8bff-f3bfbea2ed5e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.search-box-button",
+      "targets": [
+        ["css=.search-box-button", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//form[@id='small-search-box-form']/button", "xpath:idRelative"],
+        ["xpath=//form/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c1d2e3f4-a5b6-4c7d-8e9f-0a1b2c3d4e5f",
+      "comment": "",
+      "command": "storeXpathCount",
+      "target": "xpath=//div[contains(@class,'item-box')]",
+      "targets": [],
+      "value": "count"
+    }, {
+      "id": "d2e3f4a5-b6c7-4d8e-9f0a-1b2c3d4e5f6a",
+      "comment": "",
+      "command": "echo",
+      "target": "${count}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e3f4a5b6-c7d8-4e9f-0a1b-2c3d4e5f6a7b",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return 1",
+      "targets": [],
+      "value": "d"
+    }, {
+      "id": "f4a5b6c7-d8e9-4f0a-1b2c-3d4e5f6a7b8c",
+      "comment": "",
+      "command": "while",
+      "target": "${d} <= ${count}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a5b6c7d8-e9f0-4a1b-2c3d-4e5f6a7b8c9d",
+      "comment": "",
+      "command": "storeText",
+      "target": "css=.item-box:nth-child(${d}) h2 a",
+      "targets": [
+        ["css=.item-box:nth-child(${d}) h2 a", "css:finder"]
+      ],
+      "value": "productName"
+    }, {
+      "id": "b6c7d8e9-f0a1-4b2c-3d4e-5f6a7b8c9d0e",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=.item-box:nth-child(${d}) h2 a",
+      "targets": [
+        ["css=.item-box:nth-child(${d}) h2 a", "css:finder"]
+      ],
+      "value": "*Apple*"
+    }, {
+      "id": "c7d8e9f0-a1b2-4c3d-4e5f-6a7b8c9d0e1f",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return ${d} + 1",
+      "targets": [],
+      "value": "d"
+    }, {
+      "id": "d8e9f0a1-b2c3-4d4e-5f6a-7b8c9d0e1f2a",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "c2a4b40f-1d18-4b5c-bb36-01c2f7e3c8d6",
+    "name": "Test case 06 - Cart Total",
+    "commands": [{
+      "id": "aa52fb48-2d64-4de6-b64a-5a4f2f5b94b1",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c9c01d9e-40d9-4a52-9e40-4c47c5bb5e47",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1280x672",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d4eae5c2-9dd8-4ddc-a6f1-5a9b54a0ad07",
+      "comment": "",
+      "command": "open",
+      "target": "/cell-phones",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e1c4c6ae-9468-4e49-b72d-6a8c6d1f5c11",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=.product-box-add-to-cart-button",
+      "targets": [
+        ["css=.product-box-add-to-cart-button", "css:finder"]
+      ],
+      "value": "30000"
+    }, {
+      "id": "c1d2e3f4-a5b6-4c7d-8e9f-0a1b2c3d4e5f",
+      "comment": "",
+      "command": "storeXpathCount",
+      "target": "xpath=//div[contains(@class,'item-box')]",
+      "targets": [],
+      "value": "count"
+    }, {
+      "id": "d2e3f4a5-b6c7-4d8e-9f0a-1b2c3d4e5f6a",
+      "comment": "",
+      "command": "echo",
+      "target": "${count}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e3f4a5b6-c7d8-4e9f-0a1b-2c3d4e5f6a7b",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return 1",
+      "targets": [],
+      "value": "d"
+    }, {
+      "id": "f4a5b6c7-d8e9-4f0a-1b2c-3d4e5f6a7b8c",
+      "comment": "",
+      "command": "while",
+      "target": "${d} <= ${count}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a5b6c7d8-e9f0-4a1b-2c3d-4e5f6a7b8c9d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.item-box:nth-child(${d}) .product-box-add-to-cart-button",
+      "targets": [
+        ["css=.item-box:nth-child(${d}) .product-box-add-to-cart-button", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "b6c7d8e9-f0a1-4b2c-3d4e-5f6a7b8c9d0e",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return ${d} + 1",
+      "targets": [],
+      "value": "d"
+    }, {
+      "id": "c7d8e9f0-a1b2-4c3d-4e5f-6a7b8c9d0e1f",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8f6c7d8e-9b0a-4d1c-8e2f-5a6b7c8d9e0f",
+      "comment": "",
+      "command": "pause",
+      "target": "2000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a0f4dba6-07c1-4b20-9c4e-96061d0d8b8d",
+      "comment": "",
+      "command": "open",
+      "target": "/cart",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f0e1d2c3-b4a5-4f6e-8d9c-0b1a2c3d4e5f",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#shopping-cart-form",
+      "targets": [
+        ["css=#shopping-cart-form", "css:finder"]
+      ],
+      "value": "30000"
+    }, {
+      "id": "b4dbfe8a-9ad1-4dd6-925b-19c4b7712f9b",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var r=document.querySelectorAll('#shopping-cart-form tbody tr'),t=0;r.forEach(r=>{var p=parseFloat((r.querySelector('.product-unit-price')?.textContent||'').replace(/[^0-9.]/g,'')||0),q=parseInt(r.querySelector('input.qty-input')?.value||1);t+=p*q});return t.toFixed(2);",
+      "targets": [],
+      "value": "calcSubtotal"
+    }, {
+      "id": "c2d3e4f5-a6b7-4c8d-9e0f-1a2b3c4d5e6f",
+      "comment": "",
+      "command": "storeText",
+      "target": "css=.cart-total .order-subtotal",
+      "targets": [
+        ["css=.cart-total .order-subtotal", "css:finder"]
+      ],
+      "value": "subtotalText"
+    }, {
+      "id": "d3e4f5a6-b7c8-4d9e-0f1a-2b3c4d5e6f7a",
+      "comment": "",
+      "command": "echo",
+      "target": "Calculated total: ${calcSubtotal}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1c4b73e3-67a2-4b9f-a25b-e5d97ac94cc1",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var e=document.querySelector('.cart-total .order-subtotal strong,.cart-total .order-subtotal .value-summary,.cart-total tr.order-subtotal td.cart-total-right');return parseFloat((e?.textContent||'').replace(/[^0-9.]/g,'')).toFixed(2);",
+      "targets": [],
+      "value": "uiSubtotal"
+    }, {
+      "id": "e4f5a6b7-c8d9-4e0f-1a2b-3c4d5e6f7a8b",
+      "comment": "",
+      "command": "echo",
+      "target": "Displayed total: ${uiSubtotal}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2b8c2b3a-4d9f-4ec4-baf2-3d7b8f6f6e25",
+      "comment": "",
+      "command": "verify",
+      "target": "calcSubtotal",
+      "targets": [],
+      "value": "${uiSubtotal}"
+    }]
+  }, {
+    "id": "e9f9f4e1-7b1a-4f9b-89f6-0c8a1d2c3b4e",
+    "name": "Test case 07 - Cart Clear",
+    "commands": [{
+      "id": "b7d9c0b1-0c0d-4b8c-b01a-7b2c9c9d6a11",
+      "comment": "",
+      "command": "open",
+      "target": "/cart",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c1d2e3f4-a5b6-4c7d-8e9f-0a1b2c3d4e5f",
+      "comment": "",
+      "command": "storeXpathCount",
+      "target": "xpath=//input[@name='removefromcart']",
+      "targets": [],
+      "value": "count"
+    }, {
+      "id": "d2e3f4a5-b6c7-4d8e-9f0a-1b2c3d4e5f6a",
+      "comment": "",
+      "command": "echo",
+      "target": "${count}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e3f4a5b6-c7d8-4e9f-0a1b-2c3d4e5f6a7b",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return 1",
+      "targets": [],
+      "value": "d"
+    }, {
+      "id": "f4a5b6c7-d8e9-4f0a-1b2c-3d4e5f6a7b8c",
+      "comment": "",
+      "command": "while",
+      "target": "${d} <= ${count}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a5b6c7d8-e9f0-4a1b-2c3d-4e5f6a7b8c9d",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var i=${d}-1;var c=document.querySelectorAll('input[name=\"removefromcart\"]');if(i>=0 && i<c.length){c[i].click();}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b6c7d8e9-f0a1-4b2c-3d4e-5f6a7b8c9d0e",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return ${d} + 1",
+      "targets": [],
+      "value": "d"
+    }, {
+      "id": "c7d8e9f0-a1b2-4c3d-4e5f-6a7b8c9d0e1f",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1c3d5e7-9b8a-4c2d-8e1f-2a3b4c5d6e77",
+      "comment": "",
+      "command": "click",
+      "target": "name=updatecart",
+      "targets": [
+        ["name=updatecart", "name"],
+        ["css=#updatecart", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "f5a6b7c8-d9e0-4f1a-2b3c-4d5e6f7a8b9c",
+      "comment": "",
+      "command": "storeText",
+      "target": "css=.order-summary-content",
+      "targets": [
+        ["css=.order-summary-content", "css:finder"]
+      ],
+      "value": "emptyCartMessage"
+    }, {
+      "id": "a6b7c8d9-e0f1-4a2b-3c4d-5e6f7a8b9c0d",
+      "comment": "",
+      "command": "echo",
+      "target": "${emptyCartMessage}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d0e1f2a3-b4c5-4d6e-8f90-a1b2c3d4e5f6",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=.order-summary-content",
+      "targets": [
+        ["css=.order-summary-content", "css:finder"]
+      ],
+      "value": "Your Shopping Cart is empty!"
+    }]
+  }],
+  "suites": [{
+    "id": "5f930c2d-50a9-4906-820e-b588d1da8a79",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://demo.nopcommerce.com/"],
+  "plugins": []
+}
